@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teo Justa Holcmaņa mājaslapa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Lobster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stils.css">
+</head>
+<body>
+
+<canvas id="sparkle-canvas" style="position:fixed;top:0;left:0;pointer-events:none;z-index:9999;width:100%;height:100%;"></canvas>
+
+<div class="win98-bar">
+  <span>🌐</span>
+  <span class="win98-title">Netscape Navigator</span>
+  <div class="win98-btns">
+    <div class="win98-btn">_</div>
+    <div class="win98-btn">□</div>
+    <div class="win98-btn">✕</div>
+  </div>
+</div>
+
+<div class="address-bar">
+  <span>Adrese:</span>
+  <div class="address-input">http://www.justsRulle.com/SiliconValley/TedBundy/Brother/teo/</div>
+  <div class="address-go">Atvērt</div>
+</div>
+
+<div class="rainbow-hr"></div>
+
+<div class="marquee-bar cyan">
+  <span class="marquee-run">★ ČAU ČAU ČAU ČAU ČAU ČAU ČAU★ &nbsp;&nbsp; Esi SVEICINĀTS, Teo! &nbsp;&nbsp; ★ WELCOME ★ OUI ★ ARIGATO ★ &nbsp;&nbsp;</span>
+</div>
+
+<div class="page-title-wrap">
+  <div class="page-title">✨ Teo Justa Holcmaņa mājaslapa... ✨</div>
+  <div class="page-subtitle">~ Sirsnīgi sveicieni no e.e.magones❤️ ~</div>
+</div>
+
+<div class="rainbow-hr"></div>
+
+<div class="marquee-bar yellow">
+  <span class="marquee-run">🚧 MĀJASLAPAS 3.3V 🚧 &nbsp;&nbsp; LAIKAM PABEIGTA? &nbsp;&nbsp; 🚧 ES AIZMIRSU KURA BIJA PABEIGTĀ VERSIJA 🚧 &nbsp;&nbsp;</span>
+</div>
+
+<div class="layout">
+
+  <div class="left-col">
+
+    <div class="widget pink">
+      <div class="widget-title">★ Navigācija</div>
+      <button class="nav-btn" onclick="showSec('dziesma', this)">♪ Tava dziesma</button>
+      <button class="nav-btn" onclick="showSec('karoke',  this)">🎤 Tava karoke</button>
+      <button class="nav-btn" onclick="showSec('bildes',  this)">📷 Bilžu albums</button>
+      <button class="nav-btn" onclick="showSec('apsv',    this)">💌 Apsveikums</button>
+    </div>
+
+    <div class="widget cyan">
+      <div class="widget-title">👤 Par Teo</div>
+      <div style="font-size:12px;color:#aaddff;line-height:1.7;">
+        <span class="online-dot"></span><span style="color:#00ff00;">IR DZĪVAJĀ!</span><br>
+        📍 LAUKOS, ĀRPUS PURVCIEMA<br>
+        🎂 25/07/2006<br>
+        🎮 #Gamer<br>
+        🤓 Mūsu mazais vēsturnieks<br>
+        🎵 Mūzikas fans #EsDee
+      </div>
+    </div>
+
+    <div class="widget yellow">
+      <div class="widget-title">😊 Garastāvoklis</div>
+      <div style="font-size:12px;color:#ffff88;line-height:1.7;">
+        Šodien jūtos:<br>
+        <span style="font-size:22px;">Vēl skaidrā...</span><br>
+        JUSTAM SOTS JUSTAM SOTS
+      </div>
+    </div>
+
+    <div class="widget pink">
+      <div class="widget-title">🏆 Dzīves apbalovjumi:</div>
+      <div style="font-size:12px;color:#ff88ff;line-height:1.8;">
+        🎖️ Ģenerālleitnants of class 2026 #war<br>
+        🥇 1. vieta vēder dejās #bussitdown<br>
+        ? Labākais karoke dziedātājs #PeterTurnTheMusicUP
+      </div>
+    </div>
+
+  </div>
+
+  <div class="center-col">
+
+    <div class="crt-frame">
+        <img src="teo.jpg" alt="Teo" style="display:block;width:500px;height:700px;object-fit:cover;">
+    </div>
+
+    <div style="text-align:center;">
+      <div style="font-size:22px;" class="rainbow-text">~ Teodors Justs Holcmanis ~</div>
+      <div style="font-size:12px;color:#888;margin-top:3px;">Pļavnieki ⬥ Purvciems ⬥ Internetā kopš '98</div>
+    </div>
+
+    <div>
+      <div class="counter-label">Tu esi apmeklētājs nr.</div>
+      <div class="counter-box">18071925</div>
+      <div class="counter-label">Es nepaspēju uztaisīt, lai šis update-ojas!</div>
+    </div>
+
+    <div class="section-panel" id="sec-dziesma">
+      <div class="panel-inner">
+        <h2>♪ TAVA DZIESMA</h2>
+        <div class="audio-box">
+          <div style="color:#00ffff;font-size:14px;">▶ Now Playing: JustaJam.mp3</div>
+          <div class="np-bars">
+            <div class="np-bar" style="--d:.3s;--h:8px;"></div>
+            <div class="np-bar" style="--d:.5s;--h:18px;"></div>
+            <div class="np-bar" style="--d:.4s;--h:12px;"></div>
+            <div class="np-bar" style="--d:.6s;--h:20px;"></div>
+            <div class="np-bar" style="--d:.35s;--h:14px;"></div>
+            <div class="np-bar" style="--d:.55s;--h:10px;"></div>
+            <div class="np-bar" style="--d:.45s;--h:16px;"></div>
+            <div class="np-bar" style="--d:.3s;--h:6px;"></div>
+          </div>
+          <audio controls>
+            <source src="dziesma.mpeg" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-panel" id="sec-karoke">
+      <div class="panel-inner" style="border-color:#00ffff;animation:none;box-shadow:0 0 10px #00ffff;">
+        <h2 style="color:#00ffff;text-shadow:2px 2px #0000ff;">🎤 TAVA KAROKE</h2>
+        <div class="video-box">
+          <div style="color:#00ffff;font-size:14px;">▶ karoke_video.mp4</div>
+          <video controls>
+            <source src="karoke.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-panel" id="sec-bildes">
+      <div class="panel-inner" style="border-color:#ffff00;animation:none;box-shadow:0 0 10px #ffff00;">
+        <h2 style="color:#ffff00;text-shadow:2px 2px #ff8800;">📷 BILŽU ALBUMS</h2>
+        <div class="photo-grid">
+          <div class="photo-thumb"><img src="b1.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b2.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b3.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b4.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b5.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b6.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b7.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b8.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b9.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b10.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b11.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b12.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b13.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b14.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b15.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b16.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b17.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b18.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b19.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b20.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b21.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b22.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b23.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b24.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b25.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b26.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b27.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b28.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b29.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b30.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b31.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b32.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="b33.jpg" alt=""></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-panel" id="sec-apsv">
+      <div class="panel-inner" style="border-color:#ff8800;animation:none;box-shadow:0 0 10px #ff8800;">
+        <h2 style="color:#ff8800;text-shadow:2px 2px #ff0000;">💌 RAKSTISKAIS APSVEIKUMS</h2>
+        <div class="greeting">
+          <span style="color:#ffff00;font-size:18px;display:block;margin-bottom:10px;">👋 Dārgais Teo...</span>
+          Hey man! Tā kā teici, ka nevēlies naudis-ku dāvanu, tad es izdomāju, ka es tev varētu ziedot savu laiku! Lai izveidotu kaut ko paliekošu šim dzīves mile stone. 
+          Šī mājaslapa man prasīja >9h un most of my time aizgaja tupi cenšoties saprast kā var katru konteineri izvietot, dizains bla bla bla... Zinu, ka neesam tik tuvu friends, ka the other pen pals,
+          but non the less im so glad, ka mes tuvak iepazinamies un es esam satuvojusies! You have been nothing, but a great friend to me, un es nevaretu but pateicigaks par tādu cilvēku ka tu sava dzive!
+          Sava zina mes ari esam diezgan compatible, you listen to my bullshit vairakas stundas no vietas, vairakas dienas nedela. And I tolerate ar lielu smaidu uz sejas, kad tev viss zb ir un kadam ir jacies.
+          But dont you worry, es nemaku lietas nemt pie sirds. Sava zina mes esam ka old couple, kas lamajas uz viens otru, un vasara ieturam veseligaku distanci lai musu social baterija var sagatavoties nakosajam kursam.
+          We're like bull n shi. 
+          All in all, I just wanted to say, that I wish you nothing but the best. I know you will achieve everything in your life, if you'll put your mind to it. Welcome to your 20s, go crazy, much love man, happy birthday. ❤️🎂
+          <br><br>
+          <span style="color:#ff88ff;font-style:italic;">~ em25106 ~</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="right-col">
+
+    <div class="widget green">
+      <div class="widget-title">📻 TURN UP THE MUSIC</div>
+      <div class="now-playing">
+        <div style="color:#00ff00;font-size:11px;">♪ NeīstaisMincis.mp3</div>
+        <div class="np-bars">
+          <div class="np-bar" style="--d:.4s;--h:10px;"></div>
+          <div class="np-bar" style="--d:.6s;--h:18px;"></div>
+          <div class="np-bar" style="--d:.3s;--h:14px;"></div>
+          <div class="np-bar" style="--d:.5s;--h:20px;"></div>
+          <div class="np-bar" style="--d:.45s;--h:8px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="widget yellow">
+      <div class="widget-title">🔗 Lietderīgi...</div>
+      <div style="font-size:12px;line-height:1.9;color:#ffff88;">
+        <a href="https://google.com"  style="color:#ffff00;text-decoration:none;">» Google</a><br>
+        <a href="https://draugiem.lv" style="color:#ffff00;text-decoration:none;">» Draugiem.lv</a><br>
+        <a href="https://www.ss.com/lv/entertainment/acquaintances/" style="color:#ffff00;text-decoration:none;">» Sievietes.</a><br>
+        <a href="https://tinder.com" style="color:#ffff00;text-decoration:none;">» Tinder</a><br>
+        <a href="https://www.ss.com/msg/lv/animals/fish/fish/boehm.html" style="color:#ffff00;text-decoration:none;">» Jaunais Majdzinvieks</a>
+      </div>
+    </div>
+
+    <div class="widget cyan">
+      <div class="widget-title">💬 Sazinieties</div>
+      <div style="font-size:11px;color:#aaddff;line-height:1.9;">
+        📧 Phone: <span style="color:#00ffff;">22 455 274</span><br>
+        💬 E-pasts: teo@phub.com<br>
+        📟 IP: 108.144.156.70
+      </div>
+    </div>
+
+    <div class="widget pink">
+      <div class="widget-title">📝 Latest Reviews</div>
+      <div style="font-size:11px;color:#ff88ff;line-height:1.7;">
+        "Ola sénior"<br>
+        <span style="color:#666;">— Dzokers, 14.03.03</span><br><br>
+        "Rit bloki janes *laimīga seja*"<br>
+        <span style="color:#666;">— xXLiepiņšXDXx</span>
+      </div>
+    </div>
+
+    <div class="clock-box">
+      <div style="font-size:10px;color:#888;margin-bottom:2px;">HAPPY HOUR FROM 15:10</div>
+      <div class="clock-time" id="clk">00:00:00</div>
+      <div class="clock-date" id="dt"></div>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="marquee-bar pink">
+  <span class="marquee-run">✉️ Ja lasi so dzer! &nbsp;⬥&nbsp; Ja pasaki Bingoooooo visi dzer! &nbsp;⬥&nbsp; #JustaLaukiRulle &nbsp;⬥&nbsp; ニハウ &nbsp;⬥&nbsp;</span>
+</div>
+
+<div class="footer">
+  <span style="color:#666;">© 1980–2026 Teo Justam Holcmanim NEPIEDER ŠĪ MĀJASLAPA!!!</span>
+  <span><span class="blink" style="color:#ff0000;">●</span> <span style="color:#888;">TAVS IP IR SAVĀKTS LOLLL</span></span>
+  <span style="color:#444;">MADE BY MR.CLAUDE, MR.GPT, MR.SEEK, MR. GEMINI, MR.OOLAMA, MR.PILOT</span>
+</div>
+
+<script>
+  function updateClock() {
+    var now = new Date();
+    var t = [now.getHours(), now.getMinutes(), now.getSeconds()]
+      .map(function(n) { return String(n).padStart(2, '0'); }).join(':');
+    var days   = ['Sv','P','O','T','C','Pk','S'];
+    var months = ['Jan','Feb','Mar','Apr','Mai','Jūn','Jūl','Aug','Sep','Okt','Nov','Dec'];
+    document.getElementById('clk').textContent = t;
+    document.getElementById('dt').textContent  = days[now.getDay()] + ', ' + now.getDate() + ' ' + months[now.getMonth()];
+  }
+  updateClock();
+  setInterval(updateClock, 1000);
+
+  function showSec(name, btn) {
+    ['dziesma','karoke','bildes','apsv'].forEach(function(n) {
+      document.getElementById('sec-' + n).classList.remove('visible');
+    });
+    document.querySelectorAll('.nav-btn').forEach(function(b) { b.classList.remove('active'); });
+    document.getElementById('sec-' + name).classList.add('visible');
+    btn.classList.add('active');
+    document.getElementById('sec-' + name).scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  var canvas = document.getElementById('sparkle-canvas');
+  var ctx    = canvas.getContext('2d');
+  canvas.width  = window.innerWidth;
+  canvas.height = window.innerHeight;
+  window.addEventListener('resize', function() {
+    canvas.width  = window.innerWidth;
+    canvas.height = window.innerHeight;
+  });
+  var particles = [];
+  var colors = ['#ffff00','#ff00ff','#00ffff','#ff8800','#00ff00','#ff0088'];
+  document.addEventListener('mousemove', function(e) {
+    for (var i = 0; i < 3; i++) {
+      particles.push({
+        x: e.clientX, y: e.clientY,
+        vx: (Math.random() - 0.5) * 3,
+        vy: (Math.random() - 0.5) * 3 - 1,
+        life: 1, size: Math.random() * 4 + 2,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      });
+    }
+  });
+  function animateSparkles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles = particles.filter(function(p) { return p.life > 0; });
+    particles.forEach(function(p) {
+      ctx.save();
+      ctx.globalAlpha = p.life;
+      ctx.fillStyle   = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.size * p.life, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.vy += 0.1;
+      p.life -= 0.04; p.size *= 0.97;
+    });
+    requestAnimationFrame(animateSparkles);
+  }
+  animateSparkles();
+</script>
+
+</body>
+</html>
